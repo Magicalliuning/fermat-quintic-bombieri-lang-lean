@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Mathoverflow484861.Statement",
+  "solution_module": "Mathoverflow484861",
+  "theorem_names": [
+    "Mathoverflow484861.fermat_quintic_ratPoints_not_dense",
+    "Mathoverflow484861.fermat_quintic_ratPoints_not_dense.variants.equalSums"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

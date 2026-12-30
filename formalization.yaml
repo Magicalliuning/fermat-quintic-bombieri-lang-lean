@@ -1,0 +1,37 @@
+version: 1
+project:
+  name: "Weak Bombieri–Lang for the Fermat Quintic Surface and X0^d + X1^d = X2^d + X3^d (d >= 6)"
+  description: >-
+    Unconditional Lean 4 (v4.36.0) proof of both open theorems in
+    FormalConjectures/Mathoverflow/484861.lean (fermat_quintic_ratPoints_not_dense and
+    fermat_quintic_ratPoints_not_dense.variants.equalSums). Proves irreducibility via
+    Eisenstein's criterion, constructs the ProjVariety over Q, proves transcendence degree 2
+    and FunctionField.IsGeneralType via explicit derivations and valuation-chart regularity
+    of the canonical 2-form omega = z^(1-d) dx ^ dy across all 12 affine charts for all d >= 5,
+    and invokes lsernau/abc-lean's MIT-verified Theorems.bombieri_lang.
+  license: MIT
+authors:
+  - name: "Magicalliuning"
+    github: "Magicalliuning"
+classification:
+  arxiv:
+    - math.NT
+    - math.AG
+  msc2020:
+    - "11G35"
+    - "14G05"
+    - "14J29"
+sources:
+  - title: "Rational points on the Fermat quintic surface"
+    authors:
+      - name: "Joseph Harrison"
+    identifier: "https://mathoverflow.net/questions/484861"
+    relationship: background
+related_formalizations:
+  - name: "lsernau/abc-lean"
+    url: "https://github.com/lsernau/abc-lean/tree/6b1a33c1a32933e35fb9584b09ac00f74f4eea16"
+    relationship: builds-on
+automation:
+  methods:
+    - ai-assisted
+  notes: "Lean 4.36.0 unconditional proof verified with zero sorry and standard axioms."
